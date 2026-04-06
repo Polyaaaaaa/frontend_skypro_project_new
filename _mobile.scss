@@ -1,0 +1,430 @@
+@media (max-width: 767px) {
+
+    .center {
+        padding-left: 16px !important;
+        padding-right: 16px !important;
+    }
+
+    .container {
+        padding: 0; /* убираем */
+    }
+
+    /* ===== HEADER ===== */
+
+    .header {
+        padding-top: 32px;
+    }
+
+    .header__inner {
+        padding: 16px !important;
+        border-bottom: none; /* убрали белую линию */
+    }
+
+    .breadcrumbs {
+        display: flex;
+        flex-wrap: nowrap; /* все в одну строку */
+    }
+
+    .menu {
+        display: none !important;
+    }
+
+    .menu__right {
+        display: none;
+    }
+
+    .search-input {
+        display: none;
+    }
+
+    .menu__mob {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        width: 100%;
+    }
+
+    /* Логотип */
+    .logo__mob {
+        width: 99px;
+        height: 22px;
+        flex-shrink: 0;
+    }
+
+    /* Иконки */
+    .menu__mob-icons {
+        display: flex;
+        gap: 32px;
+        flex-shrink: 0;
+    }
+
+    .menu__mob-icons img {
+        width: 25px;
+        height: 25px;
+        display: block;
+    }
+
+    /* Выпадающее меню */
+    .menu__mob-links {
+        display: none;
+        flex-direction: column;
+        gap: 16px;
+        margin-top: 16px;
+    }
+
+    .menu__mob.active .menu__mob-links {
+        display: flex;
+    }
+
+    /* ===== PROMO ===== */
+
+    .promo {
+        text-align: center;
+    }
+
+    .promo__title {
+        width: 100%;
+        font-size: 48px;
+        line-height: 59px;
+        text-align: center;
+    }
+
+    .promo__text {
+        font-size: 16px;
+        line-height: 32px;
+        text-align: center;
+    }
+
+    .promo__link {
+        font-size: 14px;
+    }
+
+    .mobile-break {
+        display: inline;
+    }
+
+    .catalog-top {
+        display: flex;
+        flex-wrap: wrap;
+        row-gap: 22px;
+    }
+
+    .catalog-controls {
+        display: flex;
+        flex-wrap: wrap;
+        row-gap: 10px;
+    }
+
+    /* ===== FOR ===== */
+
+    .heading {
+        font-size: 24px;
+        line-height: 29px;
+    }
+
+    .for {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 16px;
+
+        &__item {
+            width: 343px;      /* занимает всю доступную ширину */
+            max-width: 100%;
+            height: 100%;
+            font-size: 28px;
+            line-height: 34px;
+
+            &_3 {
+                width: 343px;
+            }
+
+            &_4 {
+                width: 343px;
+            }
+
+            &_5 {
+                width: 343px;
+            }
+        }
+    }
+
+    .for-box {
+        margin-top: 0;
+        padding-top: 32px;
+    }
+
+    /* ===== Фильтр в колонку ===== */
+    .filter__form {
+        max-width: 286px;
+
+        display: flex;
+        flex-wrap: wrap;
+
+        align-items: center;
+
+        // padding-left: 48px;
+        // padding-right: 48px;
+
+        row-gap: 32px;
+    }
+
+    .color-options {
+        display: flex;
+        flex-wrap: wrap;
+        width: 189px;
+        gap: 14px;
+    }
+
+    .form__button {
+        width: 190px;
+    }
+
+    /* ===== PRODUCTS ===== */
+
+    .product-content,
+    .product-box {
+        display: grid;
+        grid-template-columns: 1fr;
+        row-gap: 32px;
+    }
+
+    .product-card {
+        width: 100%;
+        max-width: 100%;
+        box-sizing: border-box;
+    }
+
+    .product-card img {
+        width: 100%;
+        height: auto;
+        display: block;
+    }
+
+    .products__title {
+        font-size: 24px;
+        line-height: 29px;
+    }
+
+    .product-card__title {
+        margin-top: 9px;
+        margin-bottom: 8px;
+    }
+
+    .catalog-link-mobile {
+        display: block;
+        margin: 16px 0 37px 0;
+        font-size: 16px;
+        font-family: 'Montserrat', sans-serif;
+        color: #000;
+        text-decoration: underline;
+    }
+
+    /* ===== ADVANTAGES ===== */
+
+    .advantages__list {
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+    }
+
+    /* ===== FOOTER ===== */
+
+    .footer {
+        flex-direction: column;
+        align-items: center;
+        gap: 24px;
+        width: 100%;
+        padding-bottom: 32px;
+
+        &__logo {
+            display: none;
+        }
+
+        &__content {
+            width: 100%;
+            display: flex;
+            flex-direction: column; /* столбик */
+            align-items: center;
+            gap: 24px;
+        }
+
+        &__col.form {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            margin-top: 32px;
+        }
+    }
+
+    /* Меню + контакты */
+    .menu-contacts {
+        display: flex;
+        flex-wrap: nowrap;
+
+        gap: 32px;                  
+        margin-right: 0 !important;            
+        justify-content: center;  
+        
+    }
+
+    .menu-contacts .footer__col {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start; 
+    }
+    /* ===== TOP ===== */
+
+    .top__content {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .top__text {
+        font-size: 16px;
+        line-height: 32px;
+        text-align: center;
+    }
+
+    /* ===== CART MOBILE ===== */
+
+    .basket {
+        display: flex;
+        flex-direction: column;
+        gap: 32px;
+        margin-top: 32px;
+    }
+
+    .basket__content {
+        width: 100%;
+    }
+
+    .basket__form {
+        width: 100%;
+        height: auto;
+        padding: 24px 16px;
+    }
+
+    /* Карточка товара */
+    .cart {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start; /* или center — см. ниже */
+    }
+
+    .cart__left {
+        display: flex;
+        gap: 16px;
+        flex: 1; /* занимает всё доступное место */
+    }
+
+    .cart__left img {
+        width: 120px;
+        height: auto;
+    }
+
+    .cart__paragrath {
+        display: flex;
+        flex-wrap: wrap;
+        width: 253px;
+    }
+
+    .cart__info {
+        width: 100%;
+    }
+
+    .cart__heading {
+        font-size: 18px;
+        line-height: 22px;
+    }
+
+    .cart__paragrath {
+        font-size: 12px;
+    }
+
+    .cart__cost {
+        font-size: 14px;
+    }
+
+    /* input количества */
+    .cart__input {
+        width: 60px;
+        height: 40px;
+        align-self: flex-start;
+    }
+
+    .cart__left img {
+        display: none;
+    }
+
+    /* Кнопки */
+    .buttons {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .buttons__link {
+        width: 100%;
+    }
+
+    /* ===== FORM MOBILE ===== */
+
+    .form {
+        width: 100%;
+    }
+
+    .form__input {
+        width: 100%;
+        gap: 24px;
+    }
+
+    .form__input_type {
+        width: 100%;
+    }
+
+    /* Заголовок */
+    .form__paragrath {
+        font-size: 20px;
+        padding-top: 24px;
+        padding-bottom: 24px;
+    }
+
+    /* Итог */
+    .form__summ {
+        font-size: 20px;
+    }
+
+    .form__amount {
+        font-size: 20px;
+    }
+
+    /* Кнопка */
+    .form__button_basket {
+        width: 100%;
+    }
+
+    .link-desktop {
+        display: none;
+    }
+
+    .link-mobile {
+        display: inline;
+    }
+
+    .section__link_footer {
+        display: block;
+        text-align: left; /* или center — как в макете */
+    }
+
+    .buttons {
+        display: flex;
+        flex-direction: row;
+
+        &__link {
+            width: 166px;
+            font-size: 12px;
+        }
+    }
+
+}

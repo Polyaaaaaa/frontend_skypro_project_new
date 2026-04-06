@@ -1,0 +1,51 @@
+/* ===== FILTER BUTTON ===== */
+.filtering {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.filtering__button {
+    border: 1px solid #C4C4C4;
+    border-radius: 28px;
+    background-color: #fff;
+
+    padding: 9px 54px 11px 23px;
+    font-size: 16px;
+    font-family: 'Montserrat';
+
+    cursor: pointer;
+}
+
+/* ===== DROPDOWN FORM ===== */
+.filter-form {
+    position: absolute;
+    top: calc(100% + 14px);
+    right: 0;
+
+    width: 525.5px;
+    height: 548px;
+
+    display: none; /* скрыта по умолчанию */
+
+    flex-direction: column;
+    gap: 20px;
+
+    padding: 48px;
+
+    background: #fff;
+    box-shadow: 0px 4px 67px -12px rgba(0, 0, 0, 0.32);
+
+    z-index: 5;
+}
+
+/* показать форму */
+.filtering.active .filter-form {
+    display: flex;
+}
+
+.filter-form__group {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}

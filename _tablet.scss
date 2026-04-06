@@ -1,0 +1,239 @@
+@media (max-width: 1024px) {
+    .center {
+        padding-left: 24px;
+        padding-right: 24px;
+    }
+
+    .header__inner {
+        padding-left: 24px;
+        /* прижимаем шапку к краю */
+        padding-right: 24px;
+    }
+
+    .logo__img {
+        margin-left: 0;
+        /* убираем любой отступ слева */
+        padding-left: 0;
+        /* если был внутренний padding */
+    }
+
+    .catalog-title {
+        margin: 32px 0;
+        /* отступ сверху и снизу */
+        text-align: center;
+    }
+
+    .catalog-title h1 {
+        font-size: 28px;
+        font-weight: 600;
+        line-height: 1.2;
+        color: #ffffff;
+    }
+
+    .menu {
+        display: flex;
+        justify-content: space-between;
+        // width: 100%; 
+
+        gap: 32px;
+        box-sizing: border-box;
+    }
+
+    .menu__right {
+        display: flex;
+        gap: 32px;
+    }
+
+    .search-input {
+        width: 288px;
+        height: 41px;
+    }
+
+    .for {
+        &__item {
+            height: 268px;
+        }
+    }
+
+    .product-content,
+    .product-box {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(345px, 1fr));
+        gap: 29px 39px;
+    }
+
+    .footer__logo {
+        display: none;
+    }
+
+    .footer.center {
+        padding-left: 24px !important;
+        padding-right: 24px !important;
+    }
+
+    .footer {
+        display: flex;
+        flex-wrap: nowrap;
+        justify-content: flex-start;
+        /* прижимаем к левому краю */
+        gap: 32px;
+        /* расстояние между колонками */
+    }
+
+    .menu-contacts {
+        display: flex;
+        gap: 130px;
+        /* расстояние между Меню и Контактами */
+        margin-right: 100px;
+    }
+
+    .menu-contacts>.footer__col:first-child {
+        margin: 0;
+    }
+
+    .catalog-header {
+        background-image: url("images/header_catalog.png");
+
+    }
+
+    .filter__form {
+        width: 420px; // чуть меньше
+        padding: 24px 32px; // уменьшенные внутренние отступы
+        gap: 20px; // расстояние между колонками
+    }
+
+    .filter__form-left,
+    .filter__form-right {
+        gap: 16px; // расстояние между fieldset
+    }
+
+    .filter__form legend,
+    .form__fieldset .form__legend {
+        font-size: 14px; // текст заголовков меньше
+    }
+
+    .radio__label,
+    .color__label,
+    .rooms__label {
+        font-size: 12px; // подписи поменьше
+        padding-left: 24px; // чуть меньше отступ слева под кружок
+    }
+
+    .form__button {
+        width: 140px;
+        height: 36px;
+        font-size: 14px;
+    }
+
+    .subscribe__input,
+    .range__input,
+    .select-css,
+    .select-filter {
+        font-size: 14px; // текст внутри полей меньше
+        height: 36px;
+        padding: 8px 12px;
+    }
+
+    .color-options {
+        gap: 10px;
+    }
+
+    .basket {
+        display: flex;
+        flex-wrap: wrap;
+    }
+
+    .form {
+        padding-left: 30px;
+        padding-right: 30px;
+    }
+
+    .basket__content {
+        width: 100%;
+    }
+}
+
+
+
+@media (min-width: 768px) and (max-width: 833px) {
+
+    .center {
+        padding-left: 24px;
+        padding-right: 24px;
+        margin: 0;
+    }
+
+    .header__inner {
+        padding-left: 24px;
+        padding-right: 24px;
+    }
+
+    .logo__img {
+        margin-left: 0;
+        padding-left: 0;
+    }
+
+    .search-input {
+        width: 288px;
+        height: 41px;
+    }
+
+    .product-card {
+        width: 100%;
+        max-width: 345px;
+    }
+
+    /* Карточки товара подстраиваются под ширину контейнера */
+    .product-content,
+    .product-box {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 32px;
+        justify-content: flex-start;
+    }
+
+    .footer.center {
+        padding-left: 24px !important;
+        padding-right: 24px !important;
+    }
+
+    .footer {
+        display: flex;
+        flex-wrap: nowrap;
+        justify-content: flex-start;
+        /* прижимаем к левому краю */
+        gap: 32px;
+        /* расстояние между колонками */
+    }
+
+    .menu-contacts {
+        display: flex;
+        gap: 130px;
+        /* расстояние между Меню и Контактами */
+    }
+
+    .menu-contacts>.footer__col:first-child {
+        margin: 0;
+    }
+
+    .catalog-header {
+        background-image: url("images/header_catalog.png");
+    }
+
+    .filter__form {
+        width: 100%; // адаптивно под ширину экрана
+        padding: 16px;
+        gap: 16px;
+        grid-template-columns: 1fr; // одна колонка на узких экранах
+    }
+
+    .form__button {
+        width: 100%;
+        height: 40px;
+    }
+
+    .range__input {
+        width: 100%;
+    }
+
+}

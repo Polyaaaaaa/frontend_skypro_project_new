@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document Catalog</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style__catalog.css">
+</head>
+<body>
+    <div class="menu center">
+        <header class="menu__heading">
+            <a href="index.html"><img class="header__img" src="img/logo.svg" alt="Логотип"></a>
+            <input class="header__input" placeholder="Поиск" type="text">
+            <nav>
+                <ul class="header__ul">
+                    <li><a class="header__link" href="catalog.html">Каталог</a></li>
+                    <li><a class="header__link" href="basket.html">Корзина</a></li>
+                </ul>
+            </nav>
+        </header>
+    </div>
+    <div class="filter center">
+        <div class="filter__text">
+            <a href="index.html" class="filter__nav">Главная</a>
+            <a href="index.html" class="filter__nav">/</a>
+            <a href="catalog.html" class="filter__nav">Каталог товаров</a>
+        </div>
+        <div class="filter__category">
+            <select class="filter__category_nav" name="Фильтрация" id="">
+                <option value="Сперва новые">Фильтрация</option>
+            </select>
+            <form action="#" class="filter__form" method="get">
+                <fieldset class="form__fieldset">
+                    <legend class="form__legend">Сроки доставки</legend>
+                    <div class="radio"><input class="radio__input" type="radio" id="no matter" name="delivery-time" checked><label class="radio__label" for="no matter">Неважно</label></div>
+                    <div class="radio"><input class="radio__input" type="radio" id="today" name="delivery-time"><label class="radio__label" for="today">Сегодня</label></div>
+                    <div class="radio"><input class="radio__input" type="radio" id="tomorrow" name="delivery-time"><label class="radio__label" for="tomorrow">Завтра</label></div>
+                    <div class="radio"><input class="radio__input" type="radio" id="to-3-days" name="delivery-time"><label class="radio__label" for="to-3-days">До 3 дней</label></div>
+                    <div class="radio"><input class="radio__input" type="radio" id="to-7-days" name="delivery-time"><label class="radio__label" for="to-7-days">До 7 дней</label></div>
+                </fieldset>
+                <fieldset class="form__fieldset">
+                    <legend class="form__legend">Цена</legend>
+                    <div class="range"><label class="range__label" for="price-range">от 0 руб. до 100000 руб.</label>
+                    <div class="range__slider">
+                        <input type="range" class="range__input radio__input--min" name="range_1" min="1" max="100000" value="1">
+                        <!-- <input type="range" class="range__input radio__input--max" name="range_1" min="1" max="100000" value="100000"> -->
+                    </div>
+                    </div>
+                </fieldset>
+                <fieldset class="form__fieldset">
+                    <legend class="form__legend">Цвет</legend>
+                    <div class="color-options">
+                    <div class="color">
+                        <input type="checkbox" class="color__input" id="color-white">
+                        <label for="color-white" class="color__label color__white"></label>
+                    </div>
+                    <div class="color">
+                        <input type="checkbox" class="color__input" id="color-black">
+                        <label for="color-black" class="color__label color__black"></label>
+                    </div>
+                    <div class="color">
+                        <input type="checkbox" class="color__input" id="color-gray">
+                        <label for="color-gray" class="color__label color__gray"></label>
+                    </div>
+                    <div class="color">
+                        <input type="checkbox" class="color__input" id="color-red">
+                        <label for="color-red" class="color__label color__red"></label>
+                    </div>
+                    <div class="color">
+                        <input type="checkbox" class="color__input" id="color-orange">
+                        <label for="color-orange" class="color__label color__orange"></label>
+                    </div>
+                    <div class="color">
+                        <input type="checkbox" class="color__input" id="color-yellow">
+                        <label for="color-yellow" class="color__label color__yellow"></label>
+                    </div>
+                    <div class="color">
+                        <input type="checkbox" class="color__input" id="color-green">
+                        <label for="color-green" class="color__label color__green"></label>
+                    </div>
+                    <div class="color">
+                        <input type="checkbox" class="color__input" id="color-blue">
+                        <label for="color-blue" class="color__label color__blue"></label>
+                    </div>
+                    <div class="color">
+                        <input type="checkbox" class="color__input" id="color-dark-blue">
+                        <label for="color-dark-blue" class="color__label color__dark_blue"></label>
+                    </div>
+                    <div class="color">
+                        <input type="checkbox" class="color__input" id="color-violet">
+                        <label for="color-violet" class="color__label color__violet"></label>
+                    </div>
+                    <div class="color">
+                        <input type="checkbox" class="color__input" id="color-pink">
+                        <label for="color-pink" class="color__label color__pink"></label>
+                    </div>
+                    </div>
+                </fieldset>
+                <fieldset class="form__fieldset">
+                    <legend class="form__legend">Тип комнаты</legend>
+                    <div class="rooms">
+                        <input type="checkbox" class="rooms__input" id="kitchen">
+                        <label for="kitchen" class="rooms__label">Кухня и столовая</label>
+                    </div>
+                    <div class="rooms">
+                        <input type="checkbox" class="rooms__input" id="bathroom">
+                        <label for="bathroom" class="rooms__label">Ванная комната</label>
+                    </div>
+                    <div class="rooms">
+                        <input type="checkbox" class="rooms__input" id="children">
+                        <label for="children" class="rooms__label">Детская комната</label>
+                    </div>
+                    <div class="rooms">
+                        <input type="checkbox" class="rooms__input" id="home-office">
+                        <label for="home-office" class="rooms__label">Домашний офис</label>
+                    </div>
+                    <div class="rooms">
+                        <input type="checkbox" class="rooms__input" id="living-room">
+                        <label for="living-room" class="rooms__label">Гостиная</label>
+                    </div>
+                    <div class="rooms">
+                        <input type="checkbox" class="rooms__input" id="hallway">
+                        <label for="hallway" class="rooms__label">Прихожая</label>
+                    </div>
+                    <div class="rooms">
+                        <input type="checkbox" class="rooms__input" id="bedroom">
+                        <label for="bedroom" class="rooms__label">Спальня</label>
+                    </div>
+                    <div class="rooms">
+                        <input type="checkbox" class="rooms__input" id="wardrobe">
+                        <label for="wardrobe" class="rooms__label">Гардероб</label>
+                    </div>
+                    <div class="rooms">
+                        <input type="checkbox" class="rooms__input" id="country-house">
+                        <label for="country-house" class="rooms__label">Дача</label>
+                    </div> 
+                    <div class="rooms">
+                        <input type="checkbox" class="rooms__input" id="light">
+                        <label for="light" class="rooms__label">Свет</label>
+                    </div> 
+                </fieldset>
+                <button class="form__button">Применить</button>
+            </form>
+            <select class="filter__category_nav2" name="По популярности" id="">
+                <option value="Сперва новые">По популярности</option>
+            </select>
+        </div>
+    </div>
+    <section class="center">
+    <div  class="section__block">
+    <article class="product">
+        <img src="img/кровать татран.jpg" alt="Кровать TATRAN">
+        <h3 class="product__heading">Кровать TATRAN</h3>
+        <p class="product__paragrath">Основание из полированной нержавеющей стали, придает оригинальный парящий эффект.</p>
+        <p class="product__number">120 000 руб.</p>
+        <div class="product__icons">
+            <img src="img/bagsvg.svg" alt="bag">
+            <img src="img/heart.svg" alt="">
+        </div>
+    </article>
+    <article class="product">
+        <img src="img/кресло.png" alt="Кресло VILORA">
+        <h3 class="product__heading">Кресло VILORA</h3>
+        <p class="product__paragrath">Основание из полированной нержавеющей стали, придает оригинальный парящий эффект.</p>
+        <p class="product__number">21 000 руб.</p>
+        <div class="product__icons">
+            <img src="img/bagsvg.svg" alt="bag">
+            <img src="img/heart.svg" alt="">
+        </div>
+    </article>
+    <article class="product">
+        <img src="img/стол меню.jpg" alt="Стол MENU">
+        <h3 class="product__heading">Стол MENU</h3>
+        <p class="product__paragrath">Европейский дуб - отличается особой прочностью и стабильностью.</p>
+        <p class="product__number">34 000 руб.</p>
+        <div class="product__icons">
+            <img src="img/bagsvg.svg" alt="bag">
+            <img src="img/heart.svg" alt="">
+        </div>
+    </article>
+    <article class="product">
+        <img src="img/диван аскеста.jpg" alt="Диван ASKESTA">
+        <h3 class="product__heading">Диван ASKESTA</h3>
+        <p class="product__paragrath">Благодаря защелкивающемуся механизму диван легко раскладывается в комфортную кровать</p>
+        <p class="product__number">68 000 руб.</p>
+        <div class="product__icons">
+            <img src="img/bagsvg.svg" alt="bag">
+            <img src="img/heart.svg" alt="">
+        </div>
+    </article>
+    <article class="product">
+        <img src="img/кресло .jpg" alt="Кресло LUNAR">
+        <h3 class="product__heading">Кресло LUNAR</h3>
+        <p class="product__paragrath">Прекрасно переносит солнечные лучи, перепады влажности и любые осадки</p>
+        <p class="product__number">40 000 руб.</p>
+        <div class="product__icons">
+            <img src="img/bagsvg.svg" alt="bag">
+            <img src="img/heart.svg" alt="">
+        </div>
+    </article>
+    <article class="product">
+        <img src="img/шкаф настан.png" alt="Шкаф Nastan">
+        <h3 class="product__heading">Шкаф Nastan</h3>
+        <p class="product__paragrath">Мебель может быть оснащена разнообразными системами подсветки.</p>
+        <p class="product__number">80 000 руб.</p>
+        <div class="product__icons">
+            <img src="img/bagsvg.svg" alt="bag">
+            <img src="img/heart.svg" alt="">
+        </div>
+    </article>
+    <article class="product">
+        <img src="img/кровать татран.jpg" alt="Кровать TATRAN">
+        <h3 class="product__heading">Кровать TATRAN</h3>
+        <p class="product__paragrath">Основание из полированной нержавеющей стали, придает оригинальный парящий эффект.</p>
+        <p class="product__number">120 000 руб.</p>
+        <div class="product__icons">
+            <img src="img/bagsvg.svg" alt="bag">
+            <img src="img/heart.svg" alt="">
+        </div>
+    </article>
+    <article class="product">
+        <img src="img/кресло.png" alt="Кресло VILORA">
+        <h3 class="product__heading">Кресло VILORA</h3>
+        <p class="product__paragrath">Основание из полированной нержавеющей стали, придает оригинальный парящий эффект.</p>
+        <p class="product__number">21 000 руб.</p>
+        <div class="product__icons">
+            <img src="img/bagsvg.svg" alt="bag">
+            <img src="img/heart.svg" alt="">
+        </div>
+    </article>
+    <article class="product">
+        <img src="img/стол меню.jpg" alt="Стол MENU">
+        <h3 class="product__heading">Стол MENU</h3>
+        <p class="product__paragrath">Европейский дуб - отличается особой прочностью и стабильностью.</p>
+        <p class="product__number">34 000 руб.</p>
+        <div class="product__icons">
+            <img src="img/bagsvg.svg" alt="bag">
+            <img src="img/heart.svg" alt="">
+        </div>
+    </article>
+    <article class="product">
+        <img src="img/диван аскеста.jpg" alt="Диван ASKESTA">
+        <h3 class="product__heading">Диван ASKESTA</h3>
+        <p class="product__paragrath">Благодаря защелкивающемуся механизму диван легко раскладывается в комфортную кровать</p>
+        <p class="product__number">68 000 руб.</p>
+        <div class="product__icons">
+            <img src="img/bagsvg.svg" alt="bag">
+            <img src="img/heart.svg" alt="">
+        </div>
+    </article>
+    <article class="product">
+        <img src="img/кресло .jpg" alt="Кресло LUNAR">
+        <h3 class="product__heading">Кресло LUNAR</h3>
+        <p class="product__paragrath">Прекрасно переносит солнечные лучи, перепады влажности и любые осадки</p>
+        <p class="product__number">40 000 руб.</p>
+        <div class="product__icons">
+            <img src="img/bagsvg.svg" alt="bag">
+            <img src="img/heart.svg" alt="">
+        </div>
+    </article>
+    <article class="product">
+        <img src="img/шкаф настан.png" alt="Шкаф Nastan">
+        <h3 class="product__heading">Шкаф Nastan</h3>
+        <p class="product__paragrath">Мебель может быть оснащена разнообразными системами подсветки.</p>
+        <p class="product__number">80 000 руб.</p>
+        <div class="product__icons">
+            <img src="img/bagsvg.svg" alt="bag">
+            <img src="img/heart.svg" alt="">
+        </div>
+    </article>
+    </section>
+    <div class="section__link_footer center">
+        <a class="section__link_footer center" href="#">Показать ещё</a>
+    </div>
+    <footer class="footer center">
+        <div class="footer__logo">
+        <img src="img/Интерьер..svg" alt="Интерьер в футере">
+        </div>
+        <nav class="footer__nav">
+            <h4 class="footer__header">Меню</h4>
+            <ul class="footer__list">
+                <li><a class="footer__link" href="index.html">Главная</a></li>
+                <li><a class="footer__link" href="catalog.html">Каталог</a></li>
+                <li><a class="footer__link" href="basket.html">Корзина</a></li>
+            </ul>
+        </nav>
+        <div class="footer__contacts">
+        <h4 class="footer__header">Контакты</h4>
+        <a class="footer__link" href="">+7 908 800 80 80</a>
+        <a class="footer__link" href="">help@interier.com</a>
+        <div class="contacts__img">
+            <img src="img/vk.svg" alt="VK">
+            <img src="img/telegram.svg" alt="telegram">
+            <img src="img/dzen.svg" alt="dzen">
+        </div>
+        </div>
+        <form class="footer__form">
+            <p class="footer__paragrath">Получайте наши новости и обновления</p>
+            <input type="email" placeholder="Ваш e-mail" class="input__email">
+            <button class="buttfooter__buttonon">Подписаться</button>
+        </form>
+    </footer>
+</body>
+</html>

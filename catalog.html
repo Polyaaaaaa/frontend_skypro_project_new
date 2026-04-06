@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Главная</title>
+    <!-- Google Fonts Montserrat -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="animate-hover.css">
+</head>
+
+<body>
+    <header class="catalog-header center" id="top">
+        <div class="header__inner">
+            <nav class="menu">
+                <img src="images/logo.svg" alt="логотип" class="animate-hover">
+                <input class="search-input" placeholder="Поиск" type="text" name="text" id="text">
+                <div class="menu__right">
+                    <a class="menu__link menu__link--top animate-hover" href="basket.html">Корзина</a>
+                </div>
+            </nav>
+
+            <!-- Мобильное меню -->
+            <div class="menu__mob header center">
+                <img src="images/logo.svg" alt="логотип" class="logo__mob animate-hover">
+
+                <div class="menu__mob-icons">
+                    <img src="images/search_icon.png" alt="search" class="animate-hover">
+                    <img src="images/square_menu.png" alt="menu" class="animate-hover">
+                    <img src="images/basket_icon.png" alt="basket" class="animate-hover">
+                </div>
+
+                <div class="menu__mob-links">
+                    <a class="animate-hover" href="catalog.html">Каталог</a>
+                    <a class="animate-hover" href="basket.html">Корзина</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="promo__title">Каталог</div>
+    </header>
+
+    <div class="products section center">
+        <div class="catalog-top center">
+            <div class="breadcrumbs">
+                <a class="animate-hover" href="index.html">Главная</a>
+                <span>/</span>
+                <span>Каталог товаров</span>
+            </div>
+
+            <div class="catalog-controls">
+                <div class="filter">
+                    <div class="filter__category">
+                        <select class="select-filter animate-hover" name="Фильтрация" id="#">
+                            <option value="Сперва новые">Фильтрация</option>
+                        </select>
+
+                        <form action="#" class="filter__form" method="get">
+                            <div class="filter__form-left">
+                                <fieldset class="form__fieldset">
+                                    <legend class="form__legend">Сроки доставки</legend>
+                                    <div class="radio">
+                                        <input class="radio__input" type="radio" id="no-matter" name="delivery-time"
+                                            checked>
+                                        <label class="radio__label animate-hover" for="no-matter">Неважно</label>
+                                    </div>
+                                    <div class="radio">
+                                        <input class="radio__input" type="radio" id="today" name="delivery-time">
+                                        <label class="radio__label animate-hover" for="today">Сегодня</label>
+                                    </div>
+                                    <div class="radio">
+                                        <input class="radio__input" type="radio" id="tomorrow" name="delivery-time">
+                                        <label class="radio__label animate-hover" for="tomorrow">Завтра</label>
+                                    </div>
+                                    <div class="radio">
+                                        <input class="radio__input" type="radio" id="to-3-days" name="delivery-time">
+                                        <label class="radio__label animate-hover" for="to-3-days">До 3 дней</label>
+                                    </div>
+                                    <div class="radio">
+                                        <input class="radio__input" type="radio" id="to-7-days" name="delivery-time">
+                                        <label class="radio__label animate-hover" for="to-7-days">До 7 дней</label>
+                                    </div>
+                                </fieldset>
+
+                                <fieldset class="form__fieldset">
+                                    <legend class="form__legend">Цена</legend>
+                                    <div class="range">
+                                        <label class="range__label" for="price-range">от 0 руб. до 100000 руб.</label>
+                                        <div class="range__slider">
+                                            <input type="range" class="range__input range__input--min animate-hover"
+                                                min="0" max="100000" value="0">
+                                            <input type="range" class="range__input range__input--max animate-hover"
+                                                min="0" max="100000" value="100000">
+                                        </div>
+                                    </div>
+                                </fieldset>
+
+                                <fieldset class="form__fieldset">
+                                    <legend class="form__legend">Цвет</legend>
+                                    <div class="color-options">
+                                        <div class="color">
+                                            <input type="checkbox" class="color__input" id="color-white">
+                                            <label for="color-white"
+                                                class="color__label color__white animate-hover"></label>
+                                        </div>
+                                        <div class="color">
+                                            <input type="checkbox" class="color__input" id="color-black">
+                                            <label for="color-black"
+                                                class="color__label color__black animate-hover"></label>
+                                        </div>
+                                        <div class="color">
+                                            <input type="checkbox" class="color__input" id="color-gray">
+                                            <label for="color-gray"
+                                                class="color__label color__gray animate-hover"></label>
+                                        </div>
+                                        <div class="color">
+                                            <input type="checkbox" class="color__input" id="color-red">
+                                            <label for="color-red"
+                                                class="color__label color__red animate-hover"></label>
+                                        </div>
+                                        <div class="color">
+                                            <input type="checkbox" class="color__input" id="color-orange">
+                                            <label for="color-orange"
+                                                class="color__label color__orange animate-hover"></label>
+                                        </div>
+                                        <div class="color">
+                                            <input type="checkbox" class="color__input" id="color-yellow">
+                                            <label for="color-yellow"
+                                                class="color__label color__yellow animate-hover"></label>
+                                        </div>
+                                        <div class="color">
+                                            <input type="checkbox" class="color__input" id="color-green">
+                                            <label for="color-green"
+                                                class="color__label color__green animate-hover"></label>
+                                        </div>
+                                        <div class="color">
+                                            <input type="checkbox" class="color__input" id="color-mint">
+                                            <label for="color-mint"
+                                                class="color__label color__mint animate-hover"></label>
+                                        </div>
+                                        <div class="color">
+                                            <input type="checkbox" class="color__input" id="color-blue">
+                                            <label for="color-blue"
+                                                class="color__label color__blue animate-hover"></label>
+                                        </div>
+                                        <div class="color">
+                                            <input type="checkbox" class="color__input" id="color-dark-blue">
+                                            <label for="color-dark-blue"
+                                                class="color__label color__dark_blue animate-hover"></label>
+                                        </div>
+                                        <div class="color">
+                                            <input type="checkbox" class="color__input" id="color-violet">
+                                            <label for="color-violet"
+                                                class="color__label color__violet animate-hover"></label>
+                                        </div>
+                                        <div class="color">
+                                            <input type="checkbox" class="color__input" id="color-purple-dark">
+                                            <label for="color-purple-dark"
+                                                class="color__label color__purple_dark animate-hover"></label>
+                                        </div>
+                                        <div class="color">
+                                            <input type="checkbox" class="color__input" id="color-purple-dark-2">
+                                            <label for="color-purple-dark-2"
+                                                class="color__label color__purple_dark animate-hover"></label>
+                                        </div>
+                                        <div class="color">
+                                            <input type="checkbox" class="color__input" id="color-pink">
+                                            <label for="color-pink"
+                                                class="color__label color__pink animate-hover"></label>
+                                        </div>
+                                    </div>
+                                </fieldset>
+                            </div>
+
+                            <div class="filter__form-right">
+                                <fieldset class="form__fieldset">
+                                    <legend class="form__legend">Тип комнаты</legend>
+                                    <div class="rooms">
+                                        <input type="checkbox" class="rooms__input" id="kitchen">
+                                        <label for="kitchen" class="rooms__label animate-hover">Кухня и столовая</label>
+                                    </div>
+                                    <div class="rooms">
+                                        <input type="checkbox" class="rooms__input" id="bathroom">
+                                        <label for="bathroom" class="rooms__label animate-hover">Ванная комната</label>
+                                    </div>
+                                    <div class="rooms">
+                                        <input type="checkbox" class="rooms__input" id="children">
+                                        <label for="children" class="rooms__label animate-hover">Детская комната</label>
+                                    </div>
+                                    <div class="rooms">
+                                        <input type="checkbox" class="rooms__input" id="home-office">
+                                        <label for="home-office" class="rooms__label animate-hover">Домашний
+                                            офис</label>
+                                    </div>
+                                    <div class="rooms">
+                                        <input type="checkbox" class="rooms__input" id="living-room">
+                                        <label for="living-room" class="rooms__label animate-hover">Гостиная</label>
+                                    </div>
+                                    <div class="rooms">
+                                        <input type="checkbox" class="rooms__input" id="hallway">
+                                        <label for="hallway" class="rooms__label animate-hover">Прихожая</label>
+                                    </div>
+                                    <div class="rooms">
+                                        <input type="checkbox" class="rooms__input" id="bedroom">
+                                        <label for="bedroom" class="rooms__label animate-hover">Спальня</label>
+                                    </div>
+                                    <div class="rooms">
+                                        <input type="checkbox" class="rooms__input" id="wardrobe">
+                                        <label for="wardrobe" class="rooms__label animate-hover">Гардероб</label>
+                                    </div>
+                                    <div class="rooms">
+                                        <input type="checkbox" class="rooms__input" id="country-house">
+                                        <label for="country-house" class="rooms__label animate-hover">Дача</label>
+                                    </div>
+                                    <div class="rooms">
+                                        <input type="checkbox" class="rooms__input" id="light">
+                                        <label for="light" class="rooms__label animate-hover">Свет</label>
+                                    </div>
+                                </fieldset>
+
+                                <button class="form__button animate-hover">Применить</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+
+                <select class="select-css animate-hover">
+                    <option>По популярности</option>
+                    <option>Сначала новые</option>
+                    <option>Сначала старые</option>
+                </select>
+            </div>
+        </div>
+
+        <div class="product-box">
+            <!-- Карточки продуктов -->
+            <article class="product-card animate-hover">
+                <img src="images/tatran.png" alt="Кровать TATRAN" class="animate-hover">
+                <h3 class="product-card__title">Кровать TATRAN</h3>
+                <p class="product-card__description">Основание из полированной нержавеющей стали, придает оригинальный
+                    парящий эффект.</p>
+                <p class="product-card__price">120 000 руб.</p>
+            </article>
+
+            <article class="product-card animate-hover">
+                <img src="images/vilora.png" alt="Кресло VILORA" class="animate-hover">
+                <h3 class="product-card__title">Кресло VILORA</h3>
+                <p class="product-card__description">Мягкое и уютное, аккуратное и стильное. Упругие подушки, сиденья и
+                    приятная на ощупь ткань.</p>
+                <p class="product-card__price">21 000 руб.</p>
+            </article>
+
+            <article class="product-card animate-hover">
+                <img src="images/menu.png" alt="Стол MENU" class="animate-hover">
+                <h3 class="product-card__title">Стол MENU</h3>
+                <p class="product-card__description">Европейский дуб - отличается особой прочностью и стабильностью.</p>
+                <p class="product-card__price">34 000 руб.</p>
+            </article>
+
+            <article class="product-card animate-hover">
+                <img src="images/askesta.png" alt="Диван ASKESTA" class="animate-hover">
+                <h3 class="product-card__title">Диван ASKESTA</h3>
+                <p class="product-card__description">Благодаря защелкивающемуся механизму диван легко раскладывается в
+                    комфортную кровать</p>
+                <p class="product-card__price">68 000 руб.</p>
+            </article>
+
+            <article class="product-card animate-hover">
+                <img src="images/lunar.png" alt="Кресло LUNAR" class="animate-hover">
+                <h3 class="product-card__title">Кресло LUNAR</h3>
+                <p class="product-card__description">Прекрасно переносит солнечные лучи, перепады влажности и любые
+                    осадки</p>
+                <p class="product-card__price">40 000 руб.</p>
+            </article>
+
+            <article class="product-card animate-hover">
+                <img src="images/product9.jpg" alt="Шкаф Nastan" class="animate-hover">
+                <h3 class="product-card__title">Шкаф Nastan</h3>
+                <p class="product-card__description">Мебель может быть оснащена разнообразными системами подсветки.</p>
+                <p class="product-card__price">80 000 руб.</p>
+            </article>
+
+            <article class="product-card animate-hover">
+                <img src="images/tatran.png" alt="Кровать TATRAN" class="animate-hover">
+                <h3 class="product-card__title">Кровать TATRAN</h3>
+                <p class="product-card__description">Основание из полированной нержавеющей стали, придает оригинальный
+                    парящий эффект.</p>
+                <p class="product-card__price">120 000 руб.</p>
+            </article>
+
+            <article class="product-card animate-hover">
+                <img src="images/vilora.png" alt="Кресло VILORA" class="animate-hover">
+                <h3 class="product-card__title">Кресло VILORA</h3>
+                <p class="product-card__description">Мягкое и уютное, аккуратное и стильное. Упругие подушки, сиденья и
+                    приятная на ощупь ткань.</p>
+                <p class="product-card__price">21 000 руб.</p>
+            </article>
+
+            <article class="product-card animate-hover">
+                <img src="images/menu.png" alt="Стол MENU" class="animate-hover">
+                <h3 class="product-card__title">Стол MENU</h3>
+                <p class="product-card__description">Европейский дуб - отличается особой прочностью и стабильностью.</p>
+                <p class="product-card__price">34 000 руб.</p>
+            </article>
+
+            <article class="product-card animate-hover">
+                <img src="images/askesta.png" alt="Диван ASKESTA" class="animate-hover">
+                <h3 class="product-card__title">Диван ASKESTA</h3>
+                <p class="product-card__description">Благодаря защелкивающемуся механизму диван легко раскладывается в
+                    комфортную кровать</p>
+                <p class="product-card__price">68 000 руб.</p>
+            </article>
+
+            <article class="product-card animate-hover">
+                <img src="images/lunar.png" alt="Кресло LUNAR" class="animate-hover">
+                <h3 class="product-card__title">Кресло LUNAR</h3>
+                <p class="product-card__description">Прекрасно переносит солнечные лучи, перепады влажности и любые
+                    осадки</p>
+                <p class="product-card__price">40 000 руб.</p>
+            </article>
+
+            <article class="product-card animate-hover">
+                <img src="images/product9.jpg" alt="Шкаф Nastan" class="animate-hover">
+                <h3 class="product-card__title">Шкаф Nastan</h3>
+                <p class="product-card__description">Мебель может быть оснащена разнообразными системами подсветки.</p>
+                <p class="product-card__price">80 000 руб.</p>
+            </article>
+        </div>
+    </div>
+
+    <footer class="footer center">
+        <img src="images/interier.svg" alt="логотип" class="footer__logo animate-hover">
+
+        <div class="menu-contacts">
+            <div>
+                <h4 class="footer__title">Меню</h4>
+                <nav>
+                    <ul>
+                        <li><a class="footer__link animate-hover" href="index.html">Главная</a></li>
+                        <li><a class="footer__link animate-hover" href="catalog.html">Каталог</a></li>
+                        <li><a class="footer__link animate-hover" href="basket.html">Корзина</a></li>
+                    </ul>
+                </nav>
+            </div>
+
+            <div>
+                <h4 class="footer__title">Контакты</h4>
+                <a class="footer__link animate-hover" href="#">+7 908 800 80 80</a>
+                <a class="footer__link animate-hover" href="#">help@interier.com</a><br>
+                <img src="images/vk.svg" alt="иконка вк" class="animate-hover">
+                <img src="images/telegram.svg" alt="иконка телеграм" class="animate-hover">
+                <img src="images/dzen.svg" alt="иконка дзен" class="animate-hover">
+            </div>
+        </div>
+
+        <div>
+            <form class="subscribe">
+                <p class="footer__text">Получайте наши новости и обновления</p>
+                <input class="subscribe__input" placeholder="Ваш e-mail" type="email">
+                <button class="subscribe__button animate-hover" type="submit">Подписаться</button>
+            </form>
+        </div>
+    </footer>
+</body>
+
+</html>
